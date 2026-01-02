@@ -1,1 +1,0 @@
-https://github.com/Q-Division-2025-26-Odd-Semester/Repo-12/wiki/TEAM-INFORMATION
